@@ -9,7 +9,7 @@
   'use strict'
 
   window.__ModuleLoader__.load({
-    id: '@muse-local/dsh-muse-mailbox',
+    id: 'dsh-muse-mailbox',
     factory: function (require) {
       var React = require('react')
       var h = React.createElement
