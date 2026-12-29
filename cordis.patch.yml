@@ -1,0 +1,11 @@
+- insert:
+    - id: muse-dsh-mailbox
+      name: '@muse-local/dsh-muse-mailbox'
+      config:
+        mailboxRoot: 'D:/Muse-DSH-Bridge'
+        pollIntervalMs: 1000
+        heartbeatIntervalMs: 5000
+        settleGraceMs: 1200
+        answerSummaryMaxChars: 1000
+        maxTaskBytes: 1048576
+        maxPromptChars: 100000

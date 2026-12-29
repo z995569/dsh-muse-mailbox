@@ -1,0 +1,28 @@
+{
+  "name": "@muse-local/dsh-muse-mailbox",
+  "version": "0.5.0-preview.2",
+  "private": true,
+  "description": "Local file mailbox bridge for DeepSeek Harness (Muse MVP).",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/release-version.test.mjs test/protocol.test.mjs test/mailbox.test.mjs test/index.test.mjs test/input-forwarding.test.mjs test/workspace-manager.test.mjs test/conversation-history.test.mjs test/settings-store.test.mjs test/settings-center-api.test.mjs test/settings-gates.test.mjs test/execution-options.test.mjs test/cache-cleanup.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
