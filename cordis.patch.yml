@@ -1,6 +1,6 @@
 - insert:
     - id: muse-dsh-mailbox
-      name: '@muse-local/dsh-muse-mailbox'
+      name: 'dsh-muse-mailbox'
       config:
         mailboxRoot: 'D:/Muse-DSH-Bridge'
         pollIntervalMs: 1000
