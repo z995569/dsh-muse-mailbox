@@ -1,7 +1,6 @@
 {
-  "name": "@muse-local/dsh-muse-mailbox",
+  "name": "dsh-muse-mailbox",
   "version": "0.5.0-preview.2",
-  "private": true,
   "description": "Local file mailbox bridge for DeepSeek Harness (Muse MVP).",
   "type": "module",
   "exports": {
